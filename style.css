@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url(https://media.istockphoto.com/id/2187873181/photo/golden-sparkling-light-curtain.jpg?s=1024x1024&w=is&k=20&c=71norjnfBfDtemrK9_wcLuhpxZg6K-E5JBtHncKPjT4=);
+    background-position: center;
+    background-size:cover;
+    background-repeat: no-repeat;
+    backdrop-filter: blur(5px);
+}
+.main{
+   
+    background-color: #f8f9fa;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: 400px;
+    height: auto;
+
+}
+.dp{
+    padding: 5px;
+    border: 3px solid #0905f3;
+border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    margin: 20px auto;
+}
+.pic{
+      width: 400px;
+    height: auto;
+}
